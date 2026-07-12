@@ -22,8 +22,15 @@
         <div class="container-fluid px-lg-5 d-flex align-items-center justify-content-between">
             <a href="index.html" class="logo-link">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 50" width="180" height="50" style="vertical-align: middle;">
-                    <path d="M25,12 C28,12 30,15 28,18 C26,21 24,21 22,18 C20,15 22,12 25,12 Z M37,18 C40,18 42,21 40,24 C38,27 36,27 34,24 C32,21 34,18 37,18 Z M13,18 C16,18 18,21 16,24 C14,27 12,27 10,24 C8,21 10,18 13,18 Z M25,24 C30,24 35,28 35,33 C35,39 30,42 25,42 C20,42 15,39 15,33 C15,28 20,24 25,24 Z" fill="#E65F2C" />
-                    <text x="52" y="32" font-family="'Outfit', sans-serif" font-weight="600" font-size="20" fill="#2A4B35">RawPaws</text>
+                    <g class="logo-paw">
+                        <circle cx="16" cy="18" r="4.5" />
+                        <circle cx="27" cy="13" r="5" />
+                        <circle cx="38" cy="18" r="4.5" />
+                        <path d="M27,23 C33,23 37,27 37,32 C37,36 33,39 27,39 C21,39 17,36 17,32 C17,27 21,23 27,23 Z" />
+                    </g>
+                    <text x="52" y="33" class="logo-text">
+                        <tspan class="logo-text-raw">Raw</tspan><tspan class="logo-text-paws">Paws</tspan>
+                    </text>
                 </svg>
             </a>
 
@@ -46,7 +53,7 @@
                 <button class="header-toggle-btn theme-toggle-btn" aria-label="Toggle theme"><i class="bi bi-moon-stars-fill" aria-hidden="true"></i></button>
                 <button class="header-toggle-btn rtl-toggle-btn" aria-label="Toggle layout direction">RTL</button>
                 
-                <a href="login.html" class="btn-custom btn-custom-outline py-2 px-3 d-none d-sm-inline-flex">Login</a>
+                <a href="login.html" class="header-toggle-btn login-btn d-none d-sm-inline-flex">Login</a>
 
                 <!-- Mobile Hamburger Menu Button -->
                 <button class="btn border-0 d-xl-none p-1 text-secondary" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas" aria-controls="mobileMenuOffcanvas" aria-label="Open navigation menu">
@@ -218,9 +225,16 @@
                 <div class="col-lg-3">
                     <div class="footer-logo mb-3">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 50" width="180" height="50" style="vertical-align: middle;">
-                            <path d="M25,12 C28,12 30,15 28,18 C26,21 24,21 22,18 C20,15 22,12 25,12 Z M37,18 C40,18 42,21 40,24 C38,27 36,27 34,24 C32,21 34,18 37,18 Z M13,18 C16,18 18,21 16,24 C14,27 12,27 10,24 C8,21 10,18 13,18 Z M25,24 C30,24 35,28 35,33 C35,39 30,42 25,42 C20,42 15,39 15,33 C15,28 20,24 25,24 Z" fill="#E65F2C" />
-                            <text x="52" y="32" font-family="'Outfit', sans-serif" font-weight="600" font-size="20" fill="#FFFFFF">RawPaws</text>
-                        </svg>
+                    <g class="logo-paw">
+                        <circle cx="16" cy="18" r="4.5" />
+                        <circle cx="27" cy="13" r="5" />
+                        <circle cx="38" cy="18" r="4.5" />
+                        <path d="M27,23 C33,23 37,27 37,32 C37,36 33,39 27,39 C21,39 17,36 17,32 C17,27 21,23 27,23 Z" />
+                    </g>
+                    <text x="52" y="33" class="logo-text">
+                        <tspan class="logo-text-raw">Raw</tspan><tspan class="logo-text-paws">Paws</tspan>
+                    </text>
+                </svg>
                     </div>
                     <p class="small text-muted">I prepare biologically appropriate raw food diets customized for your pet's unique nutritional demands, delivered fresh to keep tails wagging.</p>
                     <div class="social-icons">
