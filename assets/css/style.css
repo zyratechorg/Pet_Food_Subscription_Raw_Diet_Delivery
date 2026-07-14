@@ -399,6 +399,21 @@ section .section-header {
     margin-right: auto;
 }
 
+.hero-home-2 .btn-custom-outline {
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.hero-home-2 .btn-custom-outline:hover {
+    background-color: #FFFFFF;
+    color: var(--color-secondary);
+}
+
+body.dark-theme .hero-home-2 .btn-custom-outline:hover {
+    background-color: #FFFFFF;
+    color: var(--bg-body);
+}
+
 /* General Pages Hero Section - Center Aligned + Background Image Overlay */
 .hero-general {
     position: relative;
@@ -832,46 +847,101 @@ body.dark-theme .newsletter-form .form-control:focus {
     box-sizing: border-box;
 }
 
-.metric-card {
+/* Premium Metric Cards Redesign */
+.metric-card-premium {
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
-    border-radius: var(--border-radius);
+    border-radius: 16px;
     padding: 1.5rem;
     display: flex;
-    align-items: center;
-    gap: 1.5rem;
+    flex-direction: column;
+    justify-content: space-between;
     transition: var(--transition-smooth);
+    height: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
 }
 
-.metric-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+.metric-card-premium:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+    border-color: rgba(230, 95, 44, 0.25);
 }
 
-.metric-icon {
-    width: 60px;
-    height: 60px;
-    border-radius: 12px;
-    background-color: rgba(230, 95, 44, 0.1);
+.metric-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.metric-label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+    color: var(--text-secondary);
+}
+
+.metric-icon-wrapper {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background-color: rgba(230, 95, 44, 0.08);
     color: var(--color-primary);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
 }
 
-.metric-info h4 {
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: 0.25rem;
+.metric-card-body {
+    margin-bottom: 0.75rem;
+}
+
+.metric-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.5px;
+    color: var(--color-secondary);
+}
+
+body.dark-theme .metric-value {
+    color: var(--text-primary);
+}
+
+.metric-card-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.72rem;
+    flex-wrap: wrap;
+}
+
+.trend-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.trend-up {
+    background-color: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+}
+
+.trend-warn {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: #ffc107;
+}
+
+.trend-text {
     color: var(--text-secondary);
 }
 
-.metric-info span {
-    font-size: 1.8rem;
-    font-weight: var(--weight-h3);
-    color: var(--color-secondary);
+.extra-small {
+    font-size: 0.7rem;
 }
 
 /* Responsive adjustments */

@@ -178,6 +178,19 @@ html[dir="rtl"] .form-label {
     text-align: right !important;
 }
 
+/* Bootstrap Checkbox form-check RTL Overrides */
+html[dir="rtl"] .form-check {
+    padding-right: 1.5em !important;
+    padding-left: 0 !important;
+    text-align: right !important;
+}
+
+html[dir="rtl"] .form-check .form-check-input {
+    float: right !important;
+    margin-right: -1.5em !important;
+    margin-left: 0 !important;
+}
+
 
 
 
