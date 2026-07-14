@@ -628,12 +628,12 @@ body.dark-theme .newsletter-form .form-control:focus {
 }
 
 .logo-text-raw {
-    fill: var(--color-primary);
+    fill: var(--color-primary) !important;
     font-weight: 800;
 }
 
 .logo-text-paws {
-    fill: var(--color-primary);
+    fill: var(--color-primary) !important;
     font-weight: 600;
     transition: var(--transition-smooth);
 }
@@ -641,7 +641,7 @@ body.dark-theme .newsletter-form .form-control:focus {
 .logo-paw path,
 .logo-paw circle,
 .logo-paw line {
-    fill: var(--color-primary);
+    fill: var(--color-primary) !important;
     transition: var(--transition-smooth);
 }
 
