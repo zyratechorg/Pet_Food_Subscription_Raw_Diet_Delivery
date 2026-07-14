@@ -75,28 +75,34 @@ html[dir="rtl"] .logo-wrapper svg,
 html[dir="rtl"] .sidebar-brand svg,
 html[dir="rtl"] .footer-logo svg {
     direction: ltr !important;
+    unicode-bidi: normal !important;
 }
 
-html[dir="rtl"] svg text {
+html[dir="rtl"] .logo-link svg *,
+html[dir="rtl"] .logo-wrapper svg *,
+html[dir="rtl"] .sidebar-brand svg *,
+html[dir="rtl"] .footer-logo svg * {
     direction: ltr !important;
     text-anchor: start !important;
     unicode-bidi: bidi-override !important;
 }
 
-/* Switch brand logo layout (paw to the right, text to the left) in RTL */
-html[dir="rtl"] .logo-link svg path,
-html[dir="rtl"] .logo-wrapper svg path,
-html[dir="rtl"] .sidebar-brand svg path,
-html[dir="rtl"] .footer-logo svg path {
-    transform: translate(110px, 0);
+/* Flip brand logo layout (paw to the right, text to the left) in RTL mode */
+html[dir="rtl"] .logo-link svg .logo-paw,
+html[dir="rtl"] .logo-wrapper svg .logo-paw,
+html[dir="rtl"] .sidebar-brand svg .logo-paw,
+html[dir="rtl"] .footer-logo svg .logo-paw {
+    transform: translate(131px, 0) !important;
 }
 
-html[dir="rtl"] .logo-link svg text,
-html[dir="rtl"] .logo-wrapper svg text,
-html[dir="rtl"] .sidebar-brand svg text,
-html[dir="rtl"] .footer-logo svg text {
-    transform: translate(-37px, 0);
+html[dir="rtl"] .logo-link svg .logo-text,
+html[dir="rtl"] .logo-wrapper svg .logo-text,
+html[dir="rtl"] .sidebar-brand svg .logo-text,
+html[dir="rtl"] .footer-logo svg .logo-text {
+    transform: translate(-15px, 0) !important;
 }
+
+
 
 
 

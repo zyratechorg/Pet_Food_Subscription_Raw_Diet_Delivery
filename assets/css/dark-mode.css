@@ -276,16 +276,22 @@ body.dark-theme .bi-apple.text-dark {
     color: #FFFFFF !important;
 }
 
-/* Authentication Page Brand Name Visibility in Dark Theme */
 body.dark-theme .logo-link svg text,
 body.dark-theme .logo-wrapper svg text,
 body.dark-theme .sidebar-brand svg text,
-body.dark-theme .footer-logo svg text {
+body.dark-theme .footer-logo svg text,
+body.dark-theme .logo-text-raw,
+body.dark-theme .logo-text-paws,
+body.dark-theme .logo-paw path,
+body.dark-theme .logo-paw circle,
+body.dark-theme .logo-paw line {
     fill: #FFFFFF !important;
 }
 
-body.dark-theme .logo-text-paws {
-    fill: #FFFFFF !important;
+body.dark-theme .logo-paw path[stroke],
+body.dark-theme .logo-paw line[stroke] {
+    stroke: #FFFFFF !important;
+    fill: none !important;
 }
 
 
