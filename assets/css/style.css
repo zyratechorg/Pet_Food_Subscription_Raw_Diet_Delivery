@@ -651,22 +651,6 @@ body.dark-theme .newsletter-form .form-control:focus {
     fill: none !important;
 }
 
-/* Sidebar logo is always white */
-.sidebar-brand .logo-paw path,
-.sidebar-brand .logo-paw circle,
-.sidebar-brand .logo-paw line,
-.sidebar-brand .logo-text,
-.sidebar-brand .logo-text-raw,
-.sidebar-brand .logo-text-paws {
-    fill: #FFFFFF !important;
-}
-
-.sidebar-brand .logo-paw path[stroke],
-.sidebar-brand .logo-paw line[stroke] {
-    stroke: #FFFFFF !important;
-    fill: none !important;
-}
-
 /* Form Styles (Login & Register) */
 .auth-page-body {
     min-height: 100vh;
@@ -1007,16 +991,6 @@ body.dark-theme .newsletter-form .form-control:focus {
     font-size: 0.875rem;
     color: var(--text-secondary);
     margin-bottom: 0;
-}
-
-/* Maintain same brand name color in both themes for navbar and footer */
-.logo-link svg text,
-.footer-logo svg text {
-    fill: var(--color-secondary) !important;
-}
-
-.sidebar-brand svg text {
-    fill: #FFFFFF !important;
 }
 
 /* Custom Hero Section Badge */
